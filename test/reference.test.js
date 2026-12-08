@@ -49,7 +49,7 @@ test("prepared reference contains the formerly missing variables and correct pla
   const reference = JSON.parse(await readFile(new URL("../site/data/reference.json", import.meta.url)));
   const entries = new Map(reference.entries.filter((entry) => entry.kind === "cvar").map((entry) => [entry.name, entry]));
   for (const name of ["cl_wheel_order", "snd_filterquality", "pr_engine", "cl_display_server_hostnames", "r_showhull", "sv_public", "net_master1"]) assert.ok(entries.has(name), name);
-  assert.equal(entries.get("r_part_vbo").defaultByPlatform.macos, "0");
-  assert.equal(entries.get("r_part_vbo").defaultByPlatform.windows, "1");
+  assert.equal(entries.get("r_part_vbo").default, "1");
+  assert.equal(entries.get("snd_filterquality").defaultByPlatform.macos, "1");
   assert.equal(entries.get("snd_filterquality").defaultByPlatform.windows, "5");
 });

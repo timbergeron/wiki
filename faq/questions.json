@@ -1,5 +1,5 @@
 [
-  {"section": "Getting started", "id": "install", "question": "Where do my Quake game files go?", "hints": ["id1", "pak0.pak", "pak1.pak", "-basedir", "quakespasm.pak", "path"]},
+  {"section": "Getting started", "id": "install", "question": "Where do my Quake game files go?", "hints": ["id1", "pak0.pak", "pak1.pak", "-basedir", "qssm.pak", "path"]},
   {"section": "Getting started", "id": "config", "question": "Where are my settings saved, and how do I use an autoexec.cfg?", "hints": ["config.cfg", "autoexec", "exec", "writeconfig", "cfg_save_aliases"]},
   {"section": "Getting started", "id": "mods", "question": "How do I run a mod or mission pack?", "hints": ["-game", "game", "-rogue", "-hipnotic", "-quoth"]},
   {"section": "Getting started", "id": "maps", "question": "How do I download and play custom maps?", "hints": ["map", "cl_web_download_url", "download", "maps"]},
@@ -26,6 +26,7 @@
   {"section": "Multiplayer", "id": "name", "question": "How do I set my player name and colors?", "hints": ["name", "color", "player", "_cl_color"]},
   {"section": "Multiplayer", "id": "lag", "question": "How do I check my connection and make online play feel smoother?", "hints": ["host_maxfps", "net_stats", "scr_ping", "cl_nopred", "cl_nolerp", "packets per second"]},
   {"section": "Multiplayer", "id": "chat", "question": "How do I chat, team chat, and mute other players?", "hints": ["say", "say_team", "messagemode", "ignore", "cl_chatmode"]},
+  {"section": "Multiplayer", "id": "translate", "question": "How do I translate chat from other players?", "hints": ["translate", "say", "say_team"]},
   {"section": "Multiplayer", "id": "host", "question": "How do I host my own server?", "hints": ["-dedicated", "maxplayers", "sv_public", "-port", "hostname", "deathmatch"]},
 
   {"section": "Demos and media", "id": "demo", "question": "How do I record and play back demos?", "hints": ["record", "stop", "playdemo", "cl_autodemo", "cl_demo_format"]},

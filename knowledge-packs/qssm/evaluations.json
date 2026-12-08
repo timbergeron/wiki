@@ -116,7 +116,7 @@
     },
     {
       "question": "How is external music organised on disk for Quakespasm?",
-      "expect": { "locator": "Quakespasm-Music.txt" }
+      "expect": { "locator": "Quake/bgmusic.c" }
     },
     {
       "question": "What does ui_live_preview do?",

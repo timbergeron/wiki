@@ -65,10 +65,6 @@
       "include": [
         "README.md",
         "BUILDING.html",
-        "Quakespasm.html",
-        "Quakespasm.txt",
-        "Quakespasm-Spiked.txt",
-        "Quakespasm-Music.txt",
         "macOS/**/*.md",
         "Misc/csqcharness/README.md"
       ],
