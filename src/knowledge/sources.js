@@ -5,6 +5,7 @@ import { readFile, readdir, stat } from "node:fs/promises";
 import { isIP } from "node:net";
 import path from "node:path";
 import { promisify } from "node:util";
+import { readCommittedFiles } from "../git-files.js";
 import { csvToRecords } from "./csv.js";
 import { pickChunker } from "./extractors.js";
 import { compileGlobs } from "./glob.js";
@@ -64,7 +65,7 @@ async function chunkFiles(source, { root, relativePaths, revision, logger, readC
     let text = "";
     try {
       if (readCommitted) {
-        text = await readCommitted(relativePath);
+        text = readCommitted(relativePath);
         if (Buffer.byteLength(text) > MAX_FILE_BYTES || text.includes("\0")) text = "";
       } else {
         const safePath = await resolveContainedPath(root, relativePath, `${source.id}:${relativePath}`);
@@ -119,11 +120,16 @@ async function collectGitWorktree(source, context) {
     .filter(Boolean)
     .filter((candidate) => include(candidate) && !exclude(candidate))
     .slice(0, MAX_FILES);
+  const committed = await readCommittedFiles(root, revision, relativePaths.map((relativePath) => pathPrefix + relativePath));
 
   return {
     revision,
     documents: await chunkFiles(source, { ...context, root, relativePaths, revision, pathPrefix,
-      readCommitted: (relativePath) => git(root, ["show", `${revision}:${pathPrefix}${relativePath}`]),
+      readCommitted: (relativePath) => {
+        const text = committed.get(pathPrefix + relativePath);
+        if (text === undefined) throw new Error("not a readable file in the cited commit");
+        return text;
+      },
     }),
   };
 }

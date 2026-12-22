@@ -85,7 +85,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero { position: relative; background: var(--bg-hero); padding: 88px 0 56px; margin-top: -60px; isolation: isolate; }
 .hero-art {
   position: absolute; inset: 0 0 auto; height: 420px; z-index: -1;
-  background: url("banner.jpg") center 30% / cover no-repeat;
+  background: url("banner.webp") center 30% / cover no-repeat;
   -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.35) 45%, transparent 100%);
   mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.35) 45%, transparent 100%);
 }

@@ -74,18 +74,18 @@ export class PackIndex {
         .map((row) => [row.id, row.authority]),
     );
     this.symbolStatement = database.prepare(`
-      SELECT s.name, s.display, s.kind, s.weight, c.id AS chunk_id
-      FROM symbols s JOIN chunks c ON c.id = s.chunk_id
-      WHERE s.name = ?
-      ORDER BY s.weight DESC
+      SELECT name, kind, weight, chunk_id
+      FROM symbols
+      WHERE name = ?
+      ORDER BY weight DESC
       LIMIT 12
     `);
+    // The search rowid is the chunk id; joining chunks would load every matching body.
     this.searchStatement = database.prepare(`
-      SELECT c.id AS chunk_id, bm25(chunk_search, 6.0, 1.0, 3.5) AS rank
+      SELECT rowid AS chunk_id, bm25(chunk_search, 6.0, 1.0, 3.5) AS score
       FROM chunk_search
-      JOIN chunks c ON c.id = chunk_search.rowid
       WHERE chunk_search MATCH ?
-      ORDER BY rank
+      ORDER BY score
       LIMIT ${FTS_LIMIT}
     `);
     this.kindSearchStatement = database.prepare(`
@@ -253,6 +253,8 @@ export class PackIndex {
 
     // A document with several matching chunks is usually the one the question is about,
     // which single-chunk bm25 scoring cannot see on its own.
+    const topic = this.selectiveTokens(tokens);
+    const uiIntent = /\b(menu\w*|ui|hud|options?|interface)\b/i.test(question);
     const documentHits = new Map();
     for (const item of resolved) {
       documentHits.set(item.chunk.document_id, (documentHits.get(item.chunk.document_id) || 0) + 1);
@@ -269,13 +271,11 @@ export class PackIndex {
         // Adjacent topic terms such as "command buffer" are more specific than
         // isolated occurrences of "command" or "buffer".
         const body = item.chunk.body.toLowerCase();
-        const topic = this.selectiveTokens(tokens);
         const phrase = topic.some((token, position) => position > 0 &&
           body.includes(`${topic[position - 1].lower} ${token.lower}`)) ? 1.5 : 1;
         // Menu drawing and event handlers mention many subsystems. For a
         // question about engine behavior, prefer its implementation; keep menu
         // code at full weight for UI questions and explicit symbol lookups.
-        const uiIntent = /\b(menu\w*|ui|hud|options?|interface)\b/i.test(question);
         const presentation = /(?:^|\/)menu\.[ch]$/.test(item.chunk.locator) && !uiIntent &&
           !item.reasons.some((reason) => !reason.endsWith("match")) ? 0.8 : 1;
         const located = locationIntent && item.chunk.kind === "source" ? 1.35 : 1;

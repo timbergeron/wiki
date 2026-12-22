@@ -10,6 +10,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 import { csvToRecords } from "../src/knowledge/csv.js";
+import { readCommittedFiles } from "../src/git-files.js";
 import { scanCvars, stripComments } from "../src/reference-source.js";
 
 const run = promisify(execFile);
@@ -67,11 +68,15 @@ async function scanSource(revision) {
   const params = new Map();
   const files = (await git("ls-tree", "-r", "--name-only", revision, "--", "Quake"))
     .split("\n").filter((file) => /\.(c|cpp|m)$/.test(file) && !VENDORED.has(path.basename(file))).sort();
-  const header = await git("show", `${revision}:Quake/quakedef.h`);
+  // Read the cited commit, including on a dirty checkout; never label local edits
+  // as evidence from a commit that does not contain them.
+  const [header, texts] = await Promise.all([
+    git("show", `${revision}:Quake/quakedef.h`),
+    readCommittedFiles(qssm, revision, files),
+  ]);
   for (const file of files) {
-    // Read the cited commit, including on a dirty checkout; never label local edits
-    // as evidence from a commit that does not contain them.
-    const text = await git("show", `${revision}:${file}`);
+    const text = texts.get(file);
+    if (text === undefined) throw new Error(`Could not read ${file} at ${revision}`);
     for (const entry of scanCvars(text, { header, file })) if (!cvars.has(entry.name)) cvars.set(entry.name, entry);
     const code = stripComments(text);
     for (const match of code.matchAll(COMMAND)) {

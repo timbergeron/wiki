@@ -60,6 +60,7 @@ test("a missing key reports Ask unavailable while the guide remains accessible",
   const response = await fetch(`${base}/api/status`, { headers: { Origin: origin } });
   assert.equal((await response.json()).ask, false);
   assert.equal((await fetch(base)).status, 200);
+  assert.equal((await fetch(`${base}/banner.webp`)).headers.get("content-type"), "image/webp");
   const ask = await fetch(`${base}/api/ask`, { method: "POST", headers: { Origin: origin } });
   assert.equal(ask.status, 503);
 });

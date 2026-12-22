@@ -6,13 +6,39 @@
   <title>QSS-M Guide</title>
   <meta name="description" content="Practical QSS-M answers, console variables, commands, and launch options, checked against the engine source.">
   <meta name="theme-color" content="#2b2b2b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="QSS-M Guide">
+  <meta property="og:description" content="Practical QSS-M answers, console variables, commands, and launch options, checked against the engine source.">
+  <meta property="og:url" content="https://qssm.quakeone.com/wiki/">
+  <meta property="og:image" content="https://qssm.quakeone.com/wiki/banner.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.png" type="image/png">
+  <script>
+    // Start the data requests now rather than after app.js and its imports arrive.
+    // Keep this above the stylesheets: they would delay it.
+    window.QSSM_DATA = Object.fromEntries(["reference.json", "faq.json"].map((file) => [file, fetch(`data/${file}`, { cache: "no-cache" })]));
+  </script>
+  <!-- Browsers may cache scripts for hours. `npm run stamp` sets each ?v= from the file's
+       contents, so a published page never mixes new and old modules. -->
+  <script type="importmap">
+    { "imports": {
+      "./search.js": "./search.js?v=7d34f90d8a",
+      "./highlight.js": "./highlight.js?v=69e5f81aca",
+      "./reference.js": "./reference.js?v=aaf03ce6ef",
+      "./stream.js": "./stream.js?v=f8e785c479"
+    } }
+  </script>
+  <link rel="modulepreload" href="search.js?v=7d34f90d8a">
+  <link rel="modulepreload" href="highlight.js?v=69e5f81aca">
+  <link rel="modulepreload" href="reference.js?v=aaf03ce6ef">
+  <link rel="modulepreload" href="stream.js?v=f8e785c479">
+  <link rel="preload" href="banner.webp" as="image" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="styles.css?v=3">
-  <script src="config.js"></script>
-  <script type="module" src="app.js?v=5"></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="styles.css?v=41e312c4d1">
+  <script src="config.js?v=92e98fb9cd"></script>
+  <script type="module" src="app.js?v=5e5172b1da"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

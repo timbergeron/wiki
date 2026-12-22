@@ -67,6 +67,8 @@ Ask stores spending in `data/ask-spend.sqlite` (`ASK_SPEND_PATH` can change the 
 
 Before live Ask retrieves passages, counts a paid request, or reserves spending, a local rule-based scope filter checks engine identifiers, player topics, and reviewed FAQ questions. Everyday words such as config, keys, or name also count when the guide itself uses the rest of the question's words. Unrelated questions receive a `422` response without contacting OpenRouter. The filter costs nothing and works without the source index. It is a heuristic, so unusual wording can be misclassified; it is not a security boundary. The running server reloads evidence when the FAQ, reference, source index, or knowledge manifest changes. Streamed answers are accepted only after successful completion; interrupted or token-limited responses show a retry message.
 
+Browsers can cache the site's scripts for hours, so `site/index.html` requests each script and stylesheet with a `?v=` taken from its contents. Run `npm run stamp` after editing any `.js` or `.css` file in `site/`; `npm test` fails if a version is out of date. A new module also needs an entry in the page's import map.
+
 `npm run check` checks every JavaScript file individually. `npm test` covers extraction, local search ranking, budget persistence/concurrency, evidence reloads, mocked answer streams, cross-origin API behavior, and source retrieval without making any OpenRouter requests. Verify the production `/api/status` endpoint before publishing a changed `askEndpoint`.
 
 ## Layout
@@ -77,6 +79,7 @@ reference/overrides.json   locally reviewed reference descriptions
 knowledge-packs/qssm/      index manifest and retrieval evaluations
 scripts/extract.js         source → reference.json
 scripts/knowledge.js       index build/query/test CLI
+scripts/stamp.js           content-based asset versions in site/index.html
 src/evidence.js            live search retrieval + answer prompt
 src/server.js              static site + streaming /api/ask
 site/data/faq.json         FAQ answers maintained in this workspace

@@ -1,16 +1,21 @@
 #!/usr/bin/env node
 import { readdir } from "node:fs/promises";
 import path from "node:path";
-import { spawnSync } from "node:child_process";
+import { spawn } from "node:child_process";
+import { once } from "node:events";
+import { availableParallelism } from "node:os";
 import { fileURLToPath } from "node:url";
 
 export async function checkFiles(files) {
+  const queue = [...files];
   let failed = false;
-  for (const file of files) {
-    const result = spawnSync(process.execPath, ["--check", file], { stdio: "inherit" });
-    if (result.error) throw result.error;
-    if (result.status !== 0) failed = true;
-  }
+  const worker = async () => {
+    while (queue.length) {
+      const [status] = await once(spawn(process.execPath, ["--check", queue.shift()], { stdio: "inherit" }), "close");
+      if (status !== 0) failed = true;
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(4, availableParallelism()) }, worker));
   return !failed;
 }
 

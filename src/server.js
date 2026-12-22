@@ -45,6 +45,7 @@ export function createWikiServer({ root = defaultRoot, env = process.env, fetchI
     ".json": "application/json; charset=utf-8",
     ".png": "image/png",
     ".jpg": "image/jpeg",
+    ".webp": "image/webp",
     ".svg": "image/svg+xml",
     ".txt": "text/plain; charset=utf-8",
   };
@@ -57,8 +58,11 @@ export function createWikiServer({ root = defaultRoot, env = process.env, fetchI
     const times = (recent.get(ip) || []).filter((time) => now - time < 600_000);
     if (times.length >= config.perIpLimit) return "You're asking faster than we can answer. Try again in a few minutes.";
     times.push(now);
+    // Keep the most recently active clients. Dropping only the oldest one means a
+    // crowd of new addresses cannot reset everybody's limit at once.
+    recent.delete(ip);
     recent.set(ip, times);
-    if (recent.size > 5000) recent.clear();
+    if (recent.size > 5000) recent.delete(recent.keys().next().value);
     return "";
   }
 

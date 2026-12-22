@@ -222,9 +222,13 @@ async function ask(question) {
 
   let sources = [];
   let text = "";
+  // Tokens arrive faster than the screen refreshes; re-render at most once per frame.
+  let frame = 0;
   const paint = () => {
-    const citations = sources.map((source) => source);
-    body.innerHTML = markdown(text, citations);
+    frame ||= requestAnimationFrame(() => {
+      frame = 0;
+      body.innerHTML = markdown(text, sources);
+    });
   };
   try {
     const response = await fetch(`${state.askBase}/api/ask`, {
@@ -245,6 +249,7 @@ async function ask(question) {
         paint();
       },
     });
+    cancelAnimationFrame(frame);
     body.classList.remove("cursor");
     // Keep only the sources the answer cited, in citation order.
     const used = [...new Set([...text.matchAll(/\[(\d+)\]/g)].map((m) => Number(m[1])))].filter((n) => sources[n - 1]);
@@ -255,6 +260,7 @@ async function ask(question) {
     card.append(...[sourceChips(cited)].filter(Boolean),
       el("p", { className: "answer-note", textContent: `Written just now from QSS-M @ ${state.reference.source.shortSha}. Double-check anything important in the console.` }));
   } catch (error) {
+    cancelAnimationFrame(frame);
     if (controller.signal.aborted) return;
     body.classList.remove("cursor");
     status.remove();
@@ -579,7 +585,8 @@ function wire() {
 }
 
 async function main() {
-  const load = (file) => fetch(`data/${file}`, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  // index.html starts these requests early; fall back if an older cached page did not.
+  const load = (file) => (window.QSSM_DATA?.[file] || fetch(`data/${file}`, { cache: "no-cache" })).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const [reference, faq] = await Promise.all([load("reference.json"), load("faq.json")]);
   if (!reference) {
     $("#version-line").textContent = "The guide couldn't load. Check your connection and try again.";
@@ -599,6 +606,8 @@ async function main() {
   renderLaunch();
   renderTimeline();
   wire();
+  // Prepare the search index while idle so the first keystroke is as quick as the rest.
+  (window.requestIdleCallback || setTimeout)(() => searchAll("fov"));
 
   fetch(`${state.askBase}/api/status`, { signal: AbortSignal.timeout(10_000) }).then((r) => (r.ok ? r.json() : null)).then((status) => {
     state.ask = Boolean(status?.ask);
