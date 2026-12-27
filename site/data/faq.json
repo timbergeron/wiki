@@ -1,14 +1,14 @@
 {
  "source": {
   "repo": "https://github.com/timbergeron/QSS-M",
-  "sha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
-  "shortSha": "3492a9ed6",
-  "committedAt": "2026-12-21T15:04:54-08:00",
-  "subject": "fix low latency timing under fps caps",
+  "sha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
+  "shortSha": "fc1c26c0a",
+  "committedAt": "2026-12-27T09:14:19-08:00",
+  "subject": "free players stuck a hair inside doors",
   "version": "1.7.0"
  },
  "maintenance": "local",
- "reviewedAt": "2026-12-22T14:58:33Z",
+ "reviewedAt": "2026-12-27T17:29:24Z",
  "answers": [
   {
    "id": "install",
@@ -19,22 +19,22 @@
     {
      "label": "Game package loading",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L6855"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L6863"
     },
     {
      "label": "Choosing the base directory",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L8781"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L8787"
     },
     {
      "label": "Listing search paths",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L2451"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L2452"
     },
     {
      "label": "Selecting a mod directory",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L7193"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L7201"
     }
    ],
    "related": [
@@ -42,7 +42,7 @@
     "-basedir",
     "game"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-22T14:58:33Z"
   },
   {
@@ -54,27 +54,27 @@
     {
      "label": "Config path preference",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L4643"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L4644"
     },
     {
      "label": "Saving configuration",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L2437"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L2436"
     },
     {
      "label": "Executing root and configs scripts",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cmd.c#L364"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cmd.c#L364"
     },
     {
      "label": "Startup script execution",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L4938"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L5012"
     },
     {
      "label": "Keeping config comments",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L1876"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L1875"
     }
    ],
    "related": [
@@ -83,7 +83,7 @@
     "sensitivity",
     "bind"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -95,12 +95,12 @@
     {
      "label": "Runtime game switching",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L7193"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L7201"
     },
     {
      "label": "Startup game and mission-pack directories",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L8839"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L8845"
     }
    ],
    "related": [
@@ -111,7 +111,7 @@
     "-rogue",
     "-quoth"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -123,22 +123,22 @@
     {
      "label": "Map path construction",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/sv_main.c#L5673"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/sv_main.c#L5673"
     },
     {
      "label": "Loose map files in game directories",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L6894"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L6902"
     },
     {
      "label": "Map listing",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host_cmd.c#L1244"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L1244"
     },
     {
      "label": "Manual map download and mirror checks",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_main.c#L7489"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_main.c#L7590"
     }
    ],
    "related": [
@@ -149,7 +149,7 @@
     "cl_web_download_url",
     "cl_web_download_url2"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -161,42 +161,42 @@
     {
      "label": "Reset Config menu actions",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/menu.c#L33469"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/menu.c#L33554"
     },
     {
      "label": "Saving a configuration backup",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L2486"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L2485"
     },
     {
      "label": "Variable reset commands",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cvar.c#L552"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cvar.c#L552"
     },
     {
      "label": "Locked and read-only variables",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cvar.c#L1222"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cvar.c#L1222"
     },
     {
      "label": "Startup scripts",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L4938"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L5012"
     },
     {
      "label": "Dated configuration backups",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L2506"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L2505"
     },
     {
      "label": "Restoring one setting from a backup",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/menu.c#L32932"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/menu.c#L33017"
     },
     {
      "label": "Undoing menu changes",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/menu.c#L10458"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/menu.c#L10537"
     }
    ],
    "related": [
@@ -206,7 +206,7 @@
     "exec",
     "writeconfig"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-22T14:58:33Z"
   },
   {
@@ -218,22 +218,22 @@
     {
      "label": "FOV defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L165"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L165"
     },
     {
      "label": "FOV limits",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L880"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L880"
     },
     {
      "label": "Widescreen FOV adaptation",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L814"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L814"
     },
     {
      "label": "Weapon FOV compensation",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/r_alias.c#L4901"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/r_alias.c#L4901"
     }
    ],
    "related": [
@@ -241,39 +241,44 @@
     "fov_adapt",
     "cl_gun_fovscale"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
    "id": "resolution",
    "section": "Graphics",
    "question": "How do I change resolution, fullscreen, and vsync?",
-   "answer": "For a 1920×1080 fullscreen mode, enter `vid_width 1920; vid_height 1080; vid_desktopfullscreen 0; vid_fullscreen 1; vid_restart`. Use `vid_fullscreen 0; vid_restart` to return to a window. Resolution and fullscreen changes take effect when you run `vid_restart`. [1][2]\n\nFor fullscreen at the desktop resolution, use `vid_desktopfullscreen 1; vid_fullscreen 1; vid_restart`. This selects desktop fullscreen instead of an exclusive display mode and is the default fullscreen type. [1][3]\n\nEnable vertical sync with `vid_vsync 1`, or disable it with `vid_vsync 0`; it applies right away, without `vid_restart`. [4] Fullscreen and vsync both default to `0`. Although the resolution variables are declared as 800×600, startup first fills them from your desktop mode, then reads saved configuration and overrides. [1][5]",
+   "answer": "For a 1920×1080 fullscreen mode, enter `vid_width 1920; vid_height 1080; vid_desktopfullscreen 0; vid_fullscreen 1; vid_restart`. Use `vid_fullscreen 0; vid_restart` to return to a window. Resolution and fullscreen changes take effect when you run `vid_restart`. [1][2]\n\nFor fullscreen at the desktop resolution, use `vid_desktopfullscreen 1; vid_fullscreen 1; vid_restart`. This selects desktop fullscreen instead of an exclusive display mode and is the default fullscreen type. [1][3]\n\nEnable vertical sync with `vid_vsync 1`, or disable it with `vid_vsync 0`; it applies right away, without `vid_restart`. [4] Fullscreen and vsync both default to `0`. Although the resolution variables are declared as 800×600, startup first fills them from your desktop mode, then reads saved configuration and overrides. [1][5]\n\nOn a Mac, switching to another app with Cmd+Tab hides the game if its fullscreen mode differs from the desktop's, so the display goes back to normal. The game returns to fullscreen when you switch back. [6]",
    "citations": [
     {
      "label": "Video setting defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L295"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L295"
     },
     {
      "label": "Applying video settings",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L1794"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L1850"
     },
     {
      "label": "Desktop and exclusive fullscreen selection",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L1401"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L1401"
     },
     {
      "label": "Vertical sync applied live",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L1734"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L1790"
     },
     {
      "label": "Desktop defaults and saved configuration",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L3385"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L3455"
+    },
+    {
+     "label": "Switching apps on macOS",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L1528"
     }
    ],
    "related": [
@@ -284,8 +289,8 @@
     "vid_vsync",
     "vid_restart"
    ],
-   "sha": "3492a9ed6",
-   "reviewedAt": "2026-12-08T03:51:53Z"
+   "sha": "fc1c26c0a",
+   "reviewedAt": "2026-12-27T17:29:24Z"
   },
   {
    "id": "fps",
@@ -296,32 +301,32 @@
     {
      "label": "Default FPS cap",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L102"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L102"
     },
     {
      "label": "Rendering cap and disconnected behavior",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L2921"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L2920"
     },
     {
      "label": "Vsync swap interval",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L1734"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L1790"
     },
     {
      "label": "Network/simulation interval selection",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L223"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L222"
     },
     {
      "label": "Server and networking update scheduling",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L4611"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L4685"
     },
     {
      "label": "Idle frame cap",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L2894"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L2893"
     }
    ],
    "related": [
@@ -331,7 +336,7 @@
     "scr_showfps",
     "cl_idlefps"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -343,19 +348,19 @@
     {
      "label": "Gamma and contrast defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L309"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L309"
     },
     {
      "label": "Gamma and contrast calculation",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L416"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L416"
     }
    ],
    "related": [
     "gamma",
     "contrast"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -367,32 +372,32 @@
     {
      "label": "Texture modes, default, and emulation override",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_texmgr.c#L441"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_texmgr.c#L441"
     },
     {
      "label": "Anisotropy default",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_texmgr.c#L36"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_texmgr.c#L36"
     },
     {
      "label": "Anisotropy hardware limits",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_texmgr.c#L635"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_texmgr.c#L635"
     },
     {
      "label": "Reduced-resolution rendering",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_rmain.c#L4833"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_rmain.c#L4833"
     },
     {
      "label": "Rendering defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_rmain.c#L167"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_rmain.c#L167"
     },
     {
      "label": "Software emulation filter override",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_texmgr.c#L461"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_texmgr.c#L461"
     }
    ],
    "related": [
@@ -402,7 +407,7 @@
     "r_softemu",
     "r_softemu_lightmap_banding"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -414,22 +419,22 @@
     {
      "label": "Weapon visibility default",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_rmain.c#L79"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_rmain.c#L79"
     },
     {
      "label": "Weapon offsets, opacity, and classic adjustment",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/view.c#L1551"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/view.c#L1551"
     },
     {
      "label": "Weapon position defaults and axes",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/view.c#L76"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/view.c#L76"
     },
     {
      "label": "Camera offset behavior",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/view.c#L1525"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/view.c#L1525"
     }
    ],
    "related": [
@@ -440,7 +445,7 @@
     "r_viewmodel_quake",
     "scr_ofsx"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -452,27 +457,27 @@
     {
      "label": "Crosshair default",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/view.c#L66"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/view.c#L66"
     },
     {
      "label": "Crosshair shapes and colors",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L5192"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L5210"
     },
     {
      "label": "Crosshair appearance defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L127"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L127"
     },
     {
      "label": "RGB and legacy color parsing",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_main.c#L9193"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_main.c#L9345"
     },
     {
      "label": "Crosshair menu ranges",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/menu.c#L22961"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/menu.c#L23040"
     }
    ],
    "related": [
@@ -482,7 +487,7 @@
     "scr_crosshairalpha",
     "scr_crosshairoutline"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -494,27 +499,27 @@
     {
      "label": "HUD defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L118"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L118"
     },
     {
      "label": "HUD style names",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/menu.c#L22075"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/menu.c#L22154"
     },
     {
      "label": "Status-bar scaling",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_draw.c#L3925"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_draw.c#L3925"
     },
     {
      "label": "Inventory visibility",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/sbar.c#L2902"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/sbar.c#L2928"
     },
     {
      "label": "Main status bar and background opacity",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/sbar.c#L3023"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/sbar.c#L3049"
     }
    ],
    "related": [
@@ -523,7 +528,7 @@
     "scr_sbaralpha",
     "viewsize"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -535,27 +540,27 @@
     {
      "label": "Overlay defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L134"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L134"
     },
     {
      "label": "FPS sampling and visibility",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L1363"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L1381"
     },
     {
      "label": "Clock modes and visibility",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L1744"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L1762"
     },
     {
      "label": "Deathmatch ping overlay",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L1880"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L1898"
     },
     {
      "label": "Movement speed displays",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L4106"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L4124"
     }
    ],
    "related": [
@@ -565,7 +570,7 @@
     "scr_showspeed",
     "viewsize"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -577,27 +582,27 @@
     {
      "label": "Backquote and tilde key names",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/keys.c#L210"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/keys.c#L208"
     },
     {
      "label": "Options menu console action",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/menu.c#L11229"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/menu.c#L11308"
     },
     {
      "label": "Shift+Escape opens the console",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/keys.c#L4033"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/keys.c#L4023"
     },
     {
      "label": "Console width and scale precedence",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L982"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L982"
     },
     {
      "label": "Console height during play",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L5595"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L5613"
     }
    ],
    "related": [
@@ -607,7 +612,7 @@
     "scr_conscale",
     "scr_consize"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-22T14:58:33Z"
   },
   {
@@ -619,17 +624,17 @@
     {
      "label": "Mouse setting defaults and saved flags",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_main.c#L66"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_main.c#L66"
     },
     {
      "label": "Mouse sensitivity and pitch application",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/in_sdl.c#L4217"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/in_sdl.c#L4217"
     },
     {
      "label": "Saving settings",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L2437"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L2436"
     }
    ],
    "related": [
@@ -638,7 +643,7 @@
     "+mlook",
     "writeconfig"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -650,27 +655,27 @@
     {
      "label": "Binding and inspecting a key",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/keys.c#L2870"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/keys.c#L2868"
     },
     {
      "label": "Binding command registration",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/keys.c#L3342"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/keys.c#L3340"
     },
     {
      "label": "Creating aliases",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cmd.c#L451"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cmd.c#L451"
     },
     {
      "label": "Semicolon command parsing",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cmd.c#L260"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cmd.c#L260"
     },
     {
      "label": "Saving bindings and aliases",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L1876"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L1875"
     }
    ],
    "related": [
@@ -683,7 +688,7 @@
     "writeconfig",
     "cfg_save_aliases"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-22T14:58:33Z"
   },
   {
@@ -695,22 +700,22 @@
     {
      "label": "Mouse look commands",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_input.c#L1046"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_input.c#L1451"
     },
     {
      "label": "Always-run setting",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_input.c#L377"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_input.c#L377"
     },
     {
      "label": "Speed-key and always-run interaction",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_input.c#L578"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_input.c#L579"
     },
     {
      "label": "Saving mouse-look state",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L1830"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L1829"
     }
    ],
    "related": [
@@ -721,7 +726,7 @@
     "bind",
     "writeconfig"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -733,22 +738,22 @@
     {
      "label": "Gamepad settings and defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/in_sdl.c#L1199"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/in_sdl.c#L1199"
     },
     {
      "label": "Controller look and inversion",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/in_sdl.c#L4073"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/in_sdl.c#L4073"
     },
     {
      "label": "Bindable gamepad button names",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/keys.c#L221"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/keys.c#L219"
     },
     {
      "label": "Reloading controller mappings",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/in_sdl.c#L3558"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/in_sdl.c#L3558"
     }
    ],
    "related": [
@@ -762,7 +767,7 @@
     "bind",
     "gamecontrollerdb_reload"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-22T14:58:33Z"
   },
   {
@@ -774,22 +779,22 @@
     {
      "label": "Connecting and connect last",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host_cmd.c#L9636"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L9684"
     },
     {
      "label": "Hostnames and explicit ports",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/net_udp.c#L552"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/net_udp.c#L557"
     },
     {
      "label": "Default network port",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/net_main.c#L124"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/net_main.c#L124"
     },
     {
      "label": "Reconnecting to the last server",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host_cmd.c#L9450"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L9498"
     }
    ],
    "related": [
@@ -797,7 +802,7 @@
     "reconnect",
     "port"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -809,17 +814,17 @@
     {
      "label": "Saved player name and colors",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_main.c#L54"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_main.c#L54"
     },
     {
      "label": "Name command and length limit",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host_cmd.c#L10472"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L10545"
     },
     {
      "label": "Color command and palette",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host_cmd.c#L11003"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L11076"
     }
    ],
    "related": [
@@ -828,44 +833,59 @@
     "topcolor",
     "bottomcolor"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
    "id": "lag",
    "question": "How do I check my connection and make online play feel smoother?",
    "section": "Multiplayer",
-   "answer": "Use `scr_ping 1` for the deathmatch ping display, or `scr_ping 3` to add the `pl` label to the packet-loss readout. Ping requests are made about every five seconds; loss is shown briefly when detected, rather than as a continuously updated percentage [1][2].\n\nFor a live view of the connection, enter `netgraph`: it cycles through compact, detailed, and off. `netgraph status` prints a one-line summary and `netgraph help` lists the other options. The mode is not saved, so put a line such as `netgraph compact topleft` in `autoexec.cfg` to keep it [6].\n\nRun `net_stats` for packet counters, including retransmissions, duplicates and dropped datagrams. Compare two readings while the problem occurs: these are accumulated counts, not a direct measurement of your current ping [3].\n\nKeep `cl_nolerp 0` for interpolated entity movement and `cl_nopred 0` to allow movement prediction when the server supports it. Both default to `0`. Prediction and interpolation can improve how movement feels, but cannot remove network latency or packet loss [4][5].",
+   "answer": "Use `scr_ping 1` for the deathmatch ping display, or `scr_ping 3` to add the `pl` label to the packet-loss readout. Ping requests are made about every five seconds; loss is shown briefly when detected, rather than as a continuously updated percentage [1][2].\n\nFor a live view of the connection, enter `netgraph`: it cycles through compact, detailed, and off. `netgraph status` prints a one-line summary and `netgraph help` lists the other options. The mode is not saved, so put a line such as `netgraph compact topleft` in `autoexec.cfg` to keep it [6].\n\nRun `net_stats` for packet counters, including retransmissions, duplicates and dropped datagrams. Compare two readings while the problem occurs: these are accumulated counts, not a direct measurement of your current ping [3].\n\nKeep `cl_nolerp 0` for interpolated entity movement and `cl_nopred 0` to allow movement prediction when the server supports it. Both default to `0`. Prediction and interpolation can improve how movement feels, but cannot remove network latency or packet loss [4][5].\n\nTo play at a higher ping on purpose, enter `ping +25` to add 25 ms of lag, or `ping =70` to add only what it takes to reach a total of 70 ms. Both go up to 400 and announce the change in public chat. `ping +0` or `ping =0` turns the lag off, and `cl_ping_status` shows how much is being added [7][8][9].",
    "citations": [
     {
      "label": "Ping display and polling",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L1873"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L1891"
     },
     {
      "label": "Packet-loss display",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L1943"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L1961"
     },
     {
      "label": "Network counters",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/net_dgrm.c#L4591"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/net_dgrm.c#L4591"
     },
     {
      "label": "Interpolation and prediction defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_main.c#L59"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_main.c#L59"
     },
     {
      "label": "Interpolation and server-supported prediction",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_main.c#L1679"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_main.c#L1681"
     },
     {
      "label": "Network graph options",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/netgraph.c#L2443"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/netgraph.c#L2443"
+    },
+    {
+     "label": "Adding or targeting a ping",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L8762"
+    },
+    {
+     "label": "Announcing added lag",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_input.c#L980"
+    },
+    {
+     "label": "Added lag status",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_input.c#L916"
     }
    ],
    "related": [
@@ -873,10 +893,14 @@
     "net_stats",
     "cl_nopred",
     "cl_nolerp",
-    "netgraph"
+    "netgraph",
+    "ping",
+    "cl_ping",
+    "pq_lag",
+    "cl_ping_status"
    ],
-   "sha": "3492a9ed6",
-   "reviewedAt": "2026-12-08T03:51:53Z"
+   "sha": "fc1c26c0a",
+   "reviewedAt": "2026-12-27T17:29:24Z"
   },
   {
    "id": "chat",
@@ -887,27 +911,27 @@
     {
      "label": "Public and team chat commands",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host_cmd.c#L10824"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L10897"
     },
     {
      "label": "Chat entry modes",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/console.c#L1291"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/console.c#L1304"
     },
     {
      "label": "Ignoring and restoring player text",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host_cmd.c#L473"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L473"
     },
     {
      "label": "Console lines sent as chat",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/keys.c#L706"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/keys.c#L704"
     },
     {
      "label": "Voice ignore command",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/snd_voip.c#L2622"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/snd_voip.c#L2622"
     }
    ],
    "related": [
@@ -920,29 +944,74 @@
     "cl_chatmode",
     "vignore"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
+  },
+  {
+   "id": "alerts",
+   "question": "How do I get an alert when someone mentions me or joins the server?",
+   "section": "Multiplayer",
+   "answer": "While the game is in the background, a chat message with your name in it or a direct message shows a system notification. To add other names people call you, list them with spaces between, such as `con_notifylist \"ranger rng\"`. Only whole words match, and case does not matter [1][2].\n\nYou are also told when someone joins a server you were alone on, and when everyone else is ready and the match is waiting only for you [3][4].\n\nTo get messages in Discord instead, set `con_notifydiscord` to a Discord webhook URL. If sending fails, the system notification is used [5]. Add `con_notifydiscord_joins 1` to send joins there too [6]. The URL is saved in your config, so remove it before you share that file.",
+   "citations": [
+    {
+     "label": "Alerts for mentions and direct messages",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/console.c#L2505"
+    },
+    {
+     "label": "Matching listed words",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/console.c#L1890"
+    },
+    {
+     "label": "Join alerts",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L3702"
+    },
+    {
+     "label": "Ready alert",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L3760"
+    },
+    {
+     "label": "Choosing Discord or a system notification",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/discord.c#L2809"
+    },
+    {
+     "label": "Sending joins to Discord",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/discord.c#L2839"
+    }
+   ],
+   "related": [
+    "con_notifylist",
+    "con_notifydiscord",
+    "con_notifydiscord_joins"
+   ],
+   "sha": "fc1c26c0a",
+   "reviewedAt": "2026-12-27T17:29:24Z"
   },
   {
    "id": "translate",
    "section": "Multiplayer",
    "question": "How do I translate chat from other players?",
-   "answer": "While connected to a server, type `translate @Rasta` in the console to read that player's chat in English, or `translate spanish @Rasta` for another language. `translate @everyone` follows all current players. Stop one player with `translate off @Rasta`, or everyone with `translate off` [1][2].\n\nTo send a translated message, enter `translate spanish Anyone up for 2v2?`; press Ctrl+Enter instead of Enter to send it to your team. Use `translate save @Rasta` to remember a player by name [1].\n\nType the command directly in the console: scripts, aliases, and servers cannot start it [2]. Translation uses an online service, so the chat being translated is sent there [3]. Enter `translate` alone for status or `translate help` for the commands [1].",
+   "answer": "While connected to a server, type `translate @Rasta` in the console to read that player's chat in English, or `translate spanish @Rasta` for another language. `translate @everyone` follows all current players. Stop one player with `translate off @Rasta`, or everyone with `translate off` [1][2].\n\nTo send a translated message, enter `translate spanish Anyone up for 2v2?`; press Ctrl+Enter instead of Enter to send it to your team. Use `translate save @Rasta` to remember a player by name; this also works while you are not connected [1].\n\nType the command directly in the console: scripts, aliases, and servers cannot start it [2]. Translation uses an online service, so the chat being translated is sent there [3]. Enter `translate` alone for status, including the players you saved, or `translate help` for the commands [1].",
    "citations": [
     {
      "label": "Translation commands",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_translate.c#L1221"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_translate.c#L1286"
     },
     {
      "label": "Console translation handling",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_translate.c#L1735"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_translate.c#L1895"
     },
     {
      "label": "Translation service and languages",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_translate.c#L29"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_translate.c#L29"
     }
    ],
    "related": [
@@ -950,8 +1019,8 @@
     "say",
     "say_team"
    ],
-   "sha": "3492a9ed6",
-   "reviewedAt": "2026-12-08T03:51:53Z"
+   "sha": "fc1c26c0a",
+   "reviewedAt": "2026-12-27T17:29:24Z"
   },
   {
    "id": "host",
@@ -962,32 +1031,32 @@
     {
      "label": "Player limit and listening",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/net_main.c#L786"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/net_main.c#L786"
     },
     {
      "label": "Dedicated and listen startup slots",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L867"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L866"
     },
     {
      "label": "Public-server defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/sv_main.c#L2110"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/sv_main.c#L2110"
     },
     {
      "label": "Master-server advertising",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/net_dgrm.c#L5793"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/net_dgrm.c#L5793"
     },
     {
      "label": "Default game port",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/net_main.c#L124"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/net_main.c#L124"
     },
     {
      "label": "Automatic server name",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/net_main.c#L189"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/net_main.c#L189"
     }
    ],
    "related": [
@@ -999,8 +1068,56 @@
     "-listen",
     "port"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
+  },
+  {
+   "id": "spectate",
+   "question": "How do I watch powerup spawns and smooth the view while spectating?",
+   "section": "Multiplayer",
+   "answer": "Enter `scr_powcam 1` to show the next Quad or Pent spawn in a corner view, from 5 seconds before it respawns until 3.5 seconds after someone takes it. `scr_powcam 2` also shows a CTF flag stand when a carrier is close to capturing there. It works while you observe and in demo playback, but needs the item timers that servers such as CRMod send to observers [1][2][3].\n\nSet the size with `scr_powcam_size 0.35`, from `0.1` to `0.5` of the view width; the default is `0.25` [4]. `scr_powcam_intro` and `scr_powcam_outro` set the seconds before and after. If nothing appears, enter `powcam` to see what it is waiting for [5].\n\nIf the view of a player you are following live looks shaky, try `cl_smoothcam_cubic 2`. It smooths the turning, but trails the player by about 40 ms. Use `cl_smoothcam_cubic 0` for the default [6].",
+   "citations": [
+    {
+     "label": "Powerup cam settings and defaults",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L7074"
+    },
+    {
+     "label": "When the powerup cam can show",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L7242"
+    },
+    {
+     "label": "CTF capture view",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L7538"
+    },
+    {
+     "label": "Size limits",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L7924"
+    },
+    {
+     "label": "Powerup cam status",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L8081"
+    },
+    {
+     "label": "Filtered view smoothing",
+     "kind": "source",
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_main.c#L2776"
+    }
+   ],
+   "related": [
+    "scr_powcam",
+    "scr_powcam_size",
+    "scr_powcam_intro",
+    "scr_powcam_outro",
+    "powcam",
+    "cl_smoothcam_cubic"
+   ],
+   "sha": "fc1c26c0a",
+   "reviewedAt": "2026-12-27T17:29:24Z"
   },
   {
    "id": "demo",
@@ -1011,27 +1128,27 @@
     {
      "label": "Recording names and destination",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_demo.c#L4374"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_demo.c#L4557"
     },
     {
      "label": "Finishing a recording",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_demo.c#L4033"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_demo.c#L4204"
     },
     {
      "label": "Playing a demo",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_demo.c#L4840"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_demo.c#L5023"
     },
     {
      "label": "Stopping playback",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host_cmd.c#L12989"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host_cmd.c#L13062"
     },
     {
      "label": "Automatic recording at signon",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cl_main.c#L1316"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cl_main.c#L1316"
     }
    ],
    "related": [
@@ -1041,7 +1158,7 @@
     "stopdemo",
     "cl_autodemo"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -1053,17 +1170,17 @@
     {
      "label": "Screenshot formats and quality defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L7571"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L8687"
     },
     {
      "label": "Screenshot paths and unique filenames",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_screen.c#L7509"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_screen.c#L8625"
     },
     {
      "label": "Opening game folders",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L7387"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L7395"
     }
    ],
    "related": [
@@ -1071,7 +1188,7 @@
     "open",
     "bind"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -1083,27 +1200,27 @@
     {
      "label": "Volume settings and defaults",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/snd_dma.c#L430"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/snd_dma.c#L430"
     },
     {
      "label": "Effects mixing before streamed music",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/snd_mix.c#L466"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/snd_mix.c#L466"
     },
     {
      "label": "External music default and formats",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/bgmusic.c#L30"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/bgmusic.c#L30"
     },
     {
      "label": "Map soundtrack filename lookup",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/bgmusic.c#L571"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/bgmusic.c#L571"
     },
     {
      "label": "Music console commands",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/bgmusic.c#L437"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/bgmusic.c#L437"
     }
    ],
    "related": [
@@ -1116,7 +1233,7 @@
     "music_stop",
     "music_loop"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -1128,27 +1245,27 @@
     {
      "label": "Windowed startup and resolution overrides",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L3428"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L3498"
     },
     {
      "label": "Disabling sound initialization",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/snd_dma.c#L798"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/snd_dma.c#L798"
     },
     {
      "label": "Safe-mode argument spelling",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/common.c#L2275"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/common.c#L2279"
     },
     {
      "label": "Startup console logging path",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/console.c#L8305"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/console.c#L8441"
     },
     {
      "label": "Console dump output",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/console.c#L339"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/console.c#L339"
     }
    ],
    "related": [
@@ -1159,7 +1276,7 @@
     "-condebug",
     "condump"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -1171,27 +1288,27 @@
     {
      "label": "Default frame-rate cap",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/host.c#L102"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/host.c#L102"
     },
     {
      "label": "Vertical sync applied live",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/gl_vidsdl.c#L1734"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/gl_vidsdl.c#L1790"
     },
     {
      "label": "Audio buffering default",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/snd_dma.c#L456"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/snd_dma.c#L456"
     },
     {
      "label": "Mixing ahead of playback",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/snd_dma.c#L1791"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/snd_dma.c#L1791"
     },
     {
      "label": "Restarting the sound device",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/snd_dma.c#L627"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/snd_dma.c#L627"
     }
    ],
    "related": [
@@ -1201,7 +1318,7 @@
     "_snd_mixahead",
     "snd_restart"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-08T03:51:53Z"
   },
   {
@@ -1213,32 +1330,32 @@
     {
      "label": "Searching command and cvar names",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cmd.c#L1043"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cmd.c#L1043"
     },
     {
      "label": "apropos and find registration",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cmd.c#L1927"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cmd.c#L1927"
     },
     {
      "label": "Cvar prefix and flag filters",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cvar.c#L110"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cvar.c#L110"
     },
     {
      "label": "Command prefix filtering",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/cmd.c#L988"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/cmd.c#L988"
     },
     {
      "label": "Describing a setting",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/descriptions.c#L194"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/descriptions.c#L194"
     },
     {
      "label": "Opening menu search",
      "kind": "source",
-     "url": "https://github.com/timbergeron/QSS-M/blob/3492a9ed6e490460fcec851588dc9c6ea51c0069/Quake/menu.c#L52127"
+     "url": "https://github.com/timbergeron/QSS-M/blob/fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a/Quake/menu.c#L52233"
     }
    ],
    "related": [
@@ -1248,7 +1365,7 @@
     "cmdlist",
     "describe"
    ],
-   "sha": "3492a9ed6",
+   "sha": "fc1c26c0a",
    "reviewedAt": "2026-12-22T14:58:33Z"
   }
  ]

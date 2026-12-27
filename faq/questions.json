@@ -26,8 +26,10 @@
   {"section": "Multiplayer", "id": "name", "question": "How do I set my player name and colors?", "hints": ["name", "color", "player", "_cl_color"]},
   {"section": "Multiplayer", "id": "lag", "question": "How do I check my connection and make online play feel smoother?", "hints": ["host_maxfps", "net_stats", "scr_ping", "cl_nopred", "cl_nolerp", "packets per second"]},
   {"section": "Multiplayer", "id": "chat", "question": "How do I chat, team chat, and mute other players?", "hints": ["say", "say_team", "messagemode", "ignore", "cl_chatmode"]},
+  {"section": "Multiplayer", "id": "alerts", "question": "How do I get an alert when someone mentions me or joins the server?", "hints": ["con_notifylist", "con_notifydiscord", "con_notifydiscord_joins", "notification", "Discord webhook"]},
   {"section": "Multiplayer", "id": "translate", "question": "How do I translate chat from other players?", "hints": ["translate", "say", "say_team"]},
   {"section": "Multiplayer", "id": "host", "question": "How do I host my own server?", "hints": ["-dedicated", "maxplayers", "sv_public", "-port", "hostname", "deathmatch"]},
+  {"section": "Multiplayer", "id": "spectate", "question": "How do I watch powerup spawns and smooth the view while spectating?", "hints": ["scr_powcam", "powcam", "cl_smoothcam_cubic", "observer", "spectator", "eyecam"]},
 
   {"section": "Demos and media", "id": "demo", "question": "How do I record and play back demos?", "hints": ["record", "stop", "playdemo", "cl_autodemo", "cl_demo_format"]},
   {"section": "Demos and media", "id": "screenshot", "question": "How do I take screenshots, and where are they saved?", "hints": ["screenshot", "screenshots", "open", "screenshot png", "qssm_"]},

@@ -2,73 +2,73 @@
   "cl_display_server_hostnames": {
     "summary": "Shows cached server hostnames in place of numeric addresses; 0 keeps raw addresses.",
     "description": "Enabled by default and saved to config. Uses the hostname cache to display a known hostname for a server IP address. When disabled or no matching cache entry is available, the numeric address remains visible.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
     "sources": ["Quake/net_hostname_cache.c:46", "Quake/net_hostname_cache.c:773"]
   },
   "cl_wheel_order": {
     "summary": "Sets weapon-wheel order using a space-separated list of weapon IDs.",
     "description": "Saved to config. Supply weapon IDs in the order you want them on the weapon wheel, such as axe shotgun lg. Unknown IDs and duplicates are ignored. An empty value uses the wheel definition's default order; the built-in default also preserves the default order supplied by a custom wheel definition.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
-    "sources": ["Quake/cl_input.c:1108", "Quake/cl_input.c:1173", "Quake/cl_input.c:1731"]
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
+    "sources": ["Quake/cl_input.c:1517", "Quake/cl_input.c:1582", "Quake/cl_input.c:2140"]
   },
   "pr_engine": {
     "summary": "Engine identification string, initialized from the compiled QSS-M version.",
     "description": "Initialized from ENGINE_NAME_AND_VER in the source header. A normal QSS-M build combines the engine name with its compiled version; a build using QSS_DATE uses the QSS date string instead.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
     "sources": ["Quake/host.c:127", "Quake/quakedef.h:61", "Quake/quakedef.h:67"]
   },
   "r_showhull": {
     "summary": "Displays collision hulls for debugging; 0 disables the display.",
     "description": "Use h0 for the point-collision boundary, h1 for the normal-player origin boundary, or h2 for the large-monster origin boundary. Optional ,diff and ,info suffixes provide comparison and diagnostic views. The default is 0.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
     "sources": ["Quake/r_hulldebug.c:269", "Quake/r_hulldebug.c:2828"]
   },
   "snd_filterquality": {
     "summary": "Sets sound resampling filter quality from 1 to 5; the default depends on the platform.",
     "description": "Accepts values from 1 through 5. The compiled default is 5 on Windows and 1 on other platforms. A value outside this range is reset to the platform default. This variable is not saved to config.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
     "sources": ["Quake/snd_dma.c:442", "Quake/snd_dma.c:563", "Quake/snd_mix.c:345"]
   },
   "sv_public": {
     "summary": "Controls public server announcements; defaults to 1 for dedicated servers and 0 otherwise.",
     "description": "The initial value is assigned at server startup: 1 for a dedicated server, 0 for a client/listen server. Setting it above 0 enables announcements to the configured master servers; 0 disables those announcements.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
     "sources": ["Quake/net_dgrm.c:75", "Quake/sv_main.c:2110", "Quake/net_dgrm.c:5797"]
   },
   "host_maxfps": {
     "summary": "Caps rendering FPS; 0 uncaps gameplay rendering. Negative values select a separate network/simulation rate.",
     "description": "Defaults to 250. Positive values cap rendering between 10 and 5000 FPS; 0 removes the gameplay cap. Vsync can still limit rendering, and the disconnected menu has its own cap. cl_idlefps can lower the rate further while the game is unfocused, minimized, paused, or idle. Dedicated servers ignore host_maxfps and use sys_ticrate. Negative values leave rendering uncapped and request a network/simulation interval between 10 and 150 Hz: for example, -72 requests 72 Hz. Zero and positive values above 72 use a 72 Hz interval. These are scheduling targets, not guarantees of a particular packet rate or lower latency.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
-    "sources": ["Quake/host.c:102", "Quake/host.c:221", "Quake/host.c:2928", "Quake/host.c:2894"]
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
+    "sources": ["Quake/host.c:102", "Quake/host.c:220", "Quake/host.c:2927", "Quake/host.c:2893"]
   },
   "snd_surround": {
     "summary": "Enables multichannel sound output; changes apply without snd_restart.",
-    "description": "Enabled by default and saved to config. Uses the audio device's preferred channel count and upmixes the engine's stereo mix. Set 0 for stereo output. Changes apply automatically, without snd_restart.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
-    "sources": ["Quake/snd_dma.c:438", "Quake/snd_dma.c:572", "Quake/snd_dma.c:693"]
+    "description": "Enabled by default and saved to config. Uses the audio device's preferred channel count, up to eight, and upmixes the engine's stereo mix. Set 0 for stereo output. Changes apply automatically, without snd_restart.",
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
+    "sources": ["Quake/snd_dma.c:438", "Quake/snd_dma.c:572", "Quake/snd_dma.c:693", "Quake/snd_sdl.c:434"]
   },
   "sv_wateraccelerate": {
     "summary": "Sets acceleration in water; -1 uses sv_accelerate.",
     "description": "Controls how quickly players accelerate while moving in water. The default of -1, like any negative value, uses the value of sv_accelerate.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
-    "sources": ["Quake/pr_ext.c:2327", "Quake/pr_ext.c:2368"]
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
+    "sources": ["Quake/pr_ext.c:2333", "Quake/pr_ext.c:2374"]
   },
   "hostname": {
     "summary": "Sets the server name other players see.",
     "description": "The name shown to players looking for your server. If it is empty, UNNAMED, or was set automatically, a server you play on takes its name from your player name when a map starts, such as Ranger (sv). If your name is still player, it stays UNNAMED. Dedicated servers use UNNAMED unless you set a name.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
     "sources": ["Quake/net_main.c:175", "Quake/net_main.c:189", "Quake/sv_main.c:5538"]
   },
   "vid_restart": {
     "summary": "Applies pending video mode changes.",
     "description": "Applies pending changes to settings such as vid_width, vid_height, and vid_fullscreen, and rebuilds graphics resources. With nothing pending it does nothing. vid_restart fast applies changes but keeps graphics resources loaded. vid_restart full rebuilds them even when nothing has changed. vid_vsync applies without this command.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
-    "sources": ["Quake/gl_vidsdl.c:1794", "Quake/gl_vidsdl.c:1938", "Quake/gl_vidsdl.c:1734"]
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
+    "sources": ["Quake/gl_vidsdl.c:1850", "Quake/gl_vidsdl.c:1994", "Quake/gl_vidsdl.c:1790"]
   },
   "gl_finish": {
     "summary": "Waits for the GPU each frame to reduce queued frames; 0 disables it.",
     "description": "The default of 0 does not wait. 1 calls glFinish every frame. 2 waits on a GPU fence after each buffer swap instead, except while vsync is on or a demo or timedemo is playing; without fence support it falls back to glFinish. Saved to config.",
-    "reviewedSha": "3492a9ed6e490460fcec851588dc9c6ea51c0069",
-    "sources": ["Quake/gl_rmain.c:4987", "Quake/gl_vidsdl.c:2904"]
+    "reviewedSha": "fc1c26c0a32d1c003f4cc3ccabd2d0fe54c2925a",
+    "sources": ["Quake/gl_rmain.c:4987", "Quake/gl_vidsdl.c:2964"]
   }
 }
